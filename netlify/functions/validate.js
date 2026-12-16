@@ -43,7 +43,7 @@ async function templeOriginalhandler(req) {
         "Content-Type": "application/json"
       },
       body: JSON.stringify({
-        model: "gpt-5-nano",
+        model: process.env.OPENAI_MODEL || "gpt-6-luna",
         store: false,
         input,
         text: {
