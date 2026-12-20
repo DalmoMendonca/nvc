@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /.netlify/
+Sitemap: https://nvc.dalmo.ai/sitemap.xml

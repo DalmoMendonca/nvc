@@ -1,0 +1,7 @@
+# NVC Practice — Nonviolent Communication OFNR Tool
+
+Practice turning a difficult message into an observation, feeling, need and request with AI feedback.
+
+- [Application](https://nvc.dalmo.ai/)
+- [How to use the OFNR model of Nonviolent Communication](https://nvc.dalmo.ai/guide/): Practice observations, feelings, needs and requests with worked examples.
+- [Project collection](https://dalmo.ai/projects/)
